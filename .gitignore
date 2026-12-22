@@ -1,0 +1,9 @@
+node_modules/
+bin/
+*.exe
+*.o
+*.out
+.DS_Store
+Thumbs.db
+npm-debug.log*
+.env

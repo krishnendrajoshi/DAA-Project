@@ -1,0 +1,119 @@
+/* ==========================================================================
+   Crestline — Responsive & Motion Preferences (responsive.css)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .workspace-split,
+  .workspace-split-wide,
+  .algo-accordion-body,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-container {
+    padding: var(--space-6) var(--space-6) var(--space-8);
+  }
+
+  .topbar {
+    padding: 0 var(--space-6);
+  }
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-md);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .main-area {
+    margin-left: 0;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .metrics-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metric-cell:nth-child(2) {
+    border-right: none;
+  }
+
+  .metric-cell:nth-child(1),
+  .metric-cell:nth-child(2) {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .module-grid,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+}
+
+@media (max-width: 600px) {
+  .page-container {
+    padding: var(--space-5) var(--space-4) var(--space-7);
+  }
+
+  .topbar {
+    padding: 0 var(--space-4);
+  }
+
+  .engine-status .engine-label-long {
+    display: none;
+  }
+
+  .page-title {
+    font-size: 1.55rem;
+  }
+
+  .metrics-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-cell {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: var(--space-4) var(--space-5);
+  }
+
+  .metric-cell:last-child {
+    border-bottom: none;
+  }
+
+  .form-row,
+  .checkbox-grid,
+  .algo-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .toast-region {
+    left: var(--space-4);
+    right: var(--space-4);
+    bottom: var(--space-4);
+    max-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "regionName": "Riverbend Basin",
+    "simulationNotice": "All zones, roads, incidents, bridge estimates, and rescue rosters are simulated academic data for algorithm demonstration only.",
+    "costFormula": "Route Cost = Travel Time (min) + Flood Risk Penalty (pts)"
+  },
+  "evacuationGraph": {
+    "nodes": [
+      { "id": "Z1", "name": "Old Wharf", "type": "zone", "x": 110, "y": 145, "elevation": "Low", "population": 420 },
+      { "id": "Z2", "name": "Cedar Flats", "type": "zone", "x": 265, "y": 95, "elevation": "Low", "population": 610 },
+      { "id": "Z3", "name": "Mill Crossing", "type": "zone", "x": 255, "y": 250, "elevation": "Moderate", "population": 340 },
+      { "id": "Z4", "name": "Harbor Market", "type": "zone", "x": 135, "y": 335, "elevation": "Low", "population": 510 },
+      { "id": "Z5", "name": "Alder Ward", "type": "zone", "x": 455, "y": 155, "elevation": "Moderate", "population": 480 },
+      { "id": "Z6", "name": "South Basin", "type": "zone", "x": 445, "y": 315, "elevation": "Low", "population": 390 },
+      { "id": "Z7", "name": "Pine Terrace", "type": "zone", "x": 625, "y": 225, "elevation": "Moderate", "population": 275 },
+      { "id": "S1", "name": "North Ridge Hall", "type": "shelter", "x": 585, "y": 80, "elevation": "High", "capacity": 1200 },
+      { "id": "S2", "name": "Civic Hill Arena", "type": "shelter", "x": 790, "y": 170, "elevation": "High", "capacity": 1800 },
+      { "id": "S3", "name": "Highland Campus", "type": "shelter", "x": 745, "y": 345, "elevation": "High", "capacity": 1500 }
+    ],
+    "edges": [
+      { "id": "R1", "from": "Z1", "to": "Z2", "travelTime": 6, "floodRisk": 5, "blocked": false, "roadName": "Levee Drive" },
+      { "id": "R2", "from": "Z1", "to": "Z3", "travelTime": 5, "floodRisk": 3, "blocked": false, "roadName": "Canal Street" },
+      { "id": "R3", "from": "Z1", "to": "Z4", "travelTime": 7, "floodRisk": 4, "blocked": false, "roadName": "Dockside Ave" },
+      { "id": "R4", "from": "Z2", "to": "Z3", "travelTime": 4, "floodRisk": 2, "blocked": false, "roadName": "Cedar Lane" },
+      { "id": "R5", "from": "Z2", "to": "Z5", "travelTime": 7, "floodRisk": 3, "blocked": false, "roadName": "Maple Viaduct" },
+      { "id": "R6", "from": "Z2", "to": "S1", "travelTime": 9, "floodRisk": 6, "blocked": false, "roadName": "Upper Weir Rd" },
+      { "id": "R7", "from": "Z3", "to": "Z5", "travelTime": 6, "floodRisk": 2, "blocked": false, "roadName": "Foundry Blvd" },
+      { "id": "R8", "from": "Z3", "to": "Z6", "travelTime": 5, "floodRisk": 4, "blocked": false, "roadName": "Trestle Road" },
+      { "id": "R9", "from": "Z4", "to": "Z3", "travelTime": 6, "floodRisk": 3, "blocked": false, "roadName": "Market Arcade" },
+      { "id": "R10", "from": "Z4", "to": "Z6", "travelTime": 8, "floodRisk": 6, "blocked": false, "roadName": "Lowland Bypass" },
+      { "id": "R11", "from": "Z5", "to": "S1", "travelTime": 5, "floodRisk": 1, "blocked": false, "roadName": "Ridge Ascent" },
+      { "id": "R12", "from": "Z5", "to": "Z7", "travelTime": 6, "floodRisk": 2, "blocked": false, "roadName": "Station Causeway" },
+      { "id": "R13", "from": "Z6", "to": "Z7", "travelTime": 7, "floodRisk": 3, "blocked": false, "roadName": "Basin Overpass" },
+      { "id": "R14", "from": "Z6", "to": "S3", "travelTime": 9, "floodRisk": 5, "blocked": false, "roadName": "South Dike Way" },
+      { "id": "R15", "from": "S1", "to": "S2", "travelTime": 7, "floodRisk": 1, "blocked": false, "roadName": "Crest Parkway" },
+      { "id": "R16", "from": "Z7", "to": "S2", "travelTime": 6, "floodRisk": 1, "blocked": false, "roadName": "Civic Approach" },
+      { "id": "R17", "from": "Z7", "to": "S3", "travelTime": 5, "floodRisk": 2, "blocked": false, "roadName": "Terrace Link" }
+    ]
+  },
+  "incidents": [
+    { "id": "INC-101", "zone": "Old Wharf", "affectedPeople": 420, "severity": 5, "description": "Ground-floor apartments submerged near levee bend." },
+    { "id": "INC-102", "zone": "Cedar Flats", "affectedPeople": 610, "severity": 4, "description": "Stormwater backflow isolating two residential blocks." },
+    { "id": "INC-103", "zone": "Harbor Market", "affectedPeople": 510, "severity": 5, "description": "Power substation flooded; clinic backup active." },
+    { "id": "INC-104", "zone": "Mill Crossing", "affectedPeople": 185, "severity": 3, "description": "Debris blocking secondary footbridge access." },
+    { "id": "INC-105", "zone": "South Basin", "affectedPeople": 390, "severity": 4, "description": "Drainage pump offline along eastern culvert." },
+    { "id": "INC-106", "zone": "Alder Ward", "affectedPeople": 240, "severity": 2, "description": "Localized road pooling slowing bus evacuation." },
+    { "id": "INC-107", "zone": "Pine Terrace", "affectedPeople": 125, "severity": 2, "description": "Downed utility pole obstructing north lane." }
+  ],
+  "bridgeNetwork": {
+    "zones": [
+      { "id": "B1", "name": "Old Wharf", "x": 120, "y": 140 },
+      { "id": "B2", "name": "Cedar Flats", "x": 310, "y": 80 },
+      { "id": "B3", "name": "Harbor Market", "x": 140, "y": 320 },
+      { "id": "B4", "name": "Mill Crossing", "x": 345, "y": 240 },
+      { "id": "B5", "name": "Alder Ward", "x": 545, "y": 105 },
+      { "id": "B6", "name": "South Basin", "x": 530, "y": 330 },
+      { "id": "B7", "name": "Pine Terrace", "x": 735, "y": 205 }
+    ],
+    "candidates": [
+      { "id": "BR-01", "from": "B1", "to": "B2", "cost": 18, "duration": "6 hrs" },
+      { "id": "BR-02", "from": "B1", "to": "B3", "cost": 14, "duration": "5 hrs" },
+      { "id": "BR-03", "from": "B1", "to": "B4", "cost": 21, "duration": "7 hrs" },
+      { "id": "BR-04", "from": "B2", "to": "B4", "cost": 12, "duration": "4 hrs" },
+      { "id": "BR-05", "from": "B2", "to": "B5", "cost": 16, "duration": "6 hrs" },
+      { "id": "BR-06", "from": "B3", "to": "B4", "cost": 15, "duration": "5 hrs" },
+      { "id": "BR-07", "from": "B3", "to": "B6", "cost": 26, "duration": "9 hrs" },
+      { "id": "BR-08", "from": "B4", "to": "B5", "cost": 19, "duration": "7 hrs" },
+      { "id": "BR-09", "from": "B4", "to": "B6", "cost": 17, "duration": "6 hrs" },
+      { "id": "BR-10", "from": "B5", "to": "B7", "cost": 20, "duration": "7 hrs" },
+      { "id": "BR-11", "from": "B6", "to": "B7", "cost": 13, "duration": "5 hrs" },
+      { "id": "BR-12", "from": "B5", "to": "B6", "cost": 24, "duration": "8 hrs" }
+    ]
+  },
+  "rescueAssignment": {
+    "capabilities": ["Swift-Water Rescue", "Medical Triage", "Heavy Lift", "Evacuation Transport"],
+    "teams": [
+      { "id": "TM-01", "name": "Unit Alpha", "skills": ["Swift-Water Rescue", "Evacuation Transport"], "available": true },
+      { "id": "TM-02", "name": "Unit Bravo", "skills": ["Medical Triage", "Swift-Water Rescue"], "available": true },
+      { "id": "TM-03", "name": "Unit Charlie", "skills": ["Heavy Lift", "Evacuation Transport"], "available": true },
+      { "id": "TM-04", "name": "Unit Delta", "skills": ["Medical Triage", "Heavy Lift"], "available": true }
+    ],
+    "zones": [
+      { "id": "ZN-01", "name": "Old Wharf", "requiredCapability": "Swift-Water Rescue", "priority": "Critical" },
+      { "id": "ZN-02", "name": "Harbor Market", "requiredCapability": "Medical Triage", "priority": "Critical" },
+      { "id": "ZN-03", "name": "Cedar Flats", "requiredCapability": "Evacuation Transport", "priority": "High" },
+      { "id": "ZN-04", "name": "South Basin", "requiredCapability": "Heavy Lift", "priority": "High" }
+    ]
+  }
+}

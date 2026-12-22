@@ -1,0 +1,19 @@
+{
+  "name": "crestline-flood-relief-daa",
+  "version": "1.0.0",
+  "description": "Disaster Relief & Flood Evacuation Management System — DAA Project with C++ algorithms, Node.js/Express backend, and Vanilla JS frontend.",
+  "main": "backend/server.js",
+  "scripts": {
+    "build:cpp": "node scripts/build-cpp.js",
+    "start": "node scripts/build-cpp.js && node backend/server.js",
+    "serve": "node backend/server.js",
+    "test": "node scripts/test-all.js"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.8",
+    "express": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
